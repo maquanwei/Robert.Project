@@ -1,0 +1,29 @@
+services:
+  web:
+    build: ./lamp
+    ports:
+      - "${APP_PORT:-8004}:80"
+    environment:
+      DB_HOST: db
+      DB_NAME: cloudsync
+      DB_USER: cloudsync
+      DB_PASSWORD: ${DB_PASSWORD:?Run ./setup-lamp.sh first}
+    depends_on:
+      db:
+        condition: service_healthy
+  db:
+    build: ./lamp/db
+    environment:
+      MARIADB_DATABASE: cloudsync
+      MARIADB_USER: cloudsync
+      MARIADB_PASSWORD: ${DB_PASSWORD:?Run ./setup-lamp.sh first}
+      MARIADB_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:?Run ./setup-lamp.sh first}
+    volumes:
+      - db_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "healthcheck.sh", "--connect", "--innodb_initialized"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+volumes:
+  db_data:
