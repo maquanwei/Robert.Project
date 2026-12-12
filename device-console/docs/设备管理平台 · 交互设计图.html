@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light"><title>系统总览 · 苹果设备管理平台</title>
+<style>
+:root{--ink:#1b3039;--dim:#536b73;--line:#d7e1e2;--paper:#f4f7f7;--teal:#08665e;--blue:#315b85;--orange:#97502c;--nav:#102f39;--shadow:0 6px 22px #173a4310}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 Inter,-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif}button,select,input{font:inherit;color:inherit}button,a{touch-action:manipulation}a{color:var(--teal);text-decoration:none}button{cursor:pointer}.skip{position:fixed;left:-50rem}.skip:focus{left:1rem;top:1rem;z-index:9;background:white}.layout{display:grid;grid-template-columns:215px minmax(0,1fr);min-height:100vh}aside{background:var(--nav);color:#fff;padding:26px 13px;position:sticky;top:0;height:100dvh;overflow:auto}.brand{display:flex;align-items:center;gap:10px;padding:0 7px 22px;border-bottom:1px solid #ffffff24}.brandmark{width:39px;height:39px;background:#b6e5cd;color:#134b41;display:grid;place-items:center;border-radius:10px}.brand b{font-size:17px}.brand small{display:block;color:#a8c2c9;font:11px/1.4 ui-monospace,monospace;letter-spacing:.08em}.nav-group{color:#97b3bd;font-size:12px;margin:20px 12px 5px}nav a{color:#d9e8e9;display:flex;gap:12px;align-items:center;padding:9px 12px;border-radius:7px;font-size:14px}nav a:hover{background:#ffffff12}nav a[aria-current=page]{background:#30515a;color:white;box-shadow:inset 3px 0 #99dbbb}svg.ico{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;flex:none}main{min-width:0}header{height:52px;background:#fbfdfc;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 clamp(16px,3vw,48px);font-size:13px;color:var(--dim)}header b{color:var(--ink)}.stamp{font:12px ui-monospace,monospace}#page{padding:26px clamp(16px,3vw,48px) 40px;max-width:1540px;margin:auto}.hero{display:flex;align-items:end;justify-content:space-between;gap:1rem;margin-bottom:21px}h1,h2,h3,p{margin:0}h1{font-size:clamp(26px,3vw,40px);line-height:1.25;letter-spacing:-.045em}h2{font-size:19px;letter-spacing:-.02em}h3{font-size:16px}.hero p,.muted{color:var(--dim)}.hero p{font-size:15px;margin-top:7px}.label{font:12px ui-monospace,monospace;letter-spacing:.11em;color:var(--teal);margin-bottom:7px}.box,.detail,.card,.sim{background:white;border:1px solid var(--line);border-radius:13px;box-shadow:var(--shadow)}.box{overflow:hidden}.bar,.line{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}.bar{padding:13px 17px;border-bottom:1px solid var(--line)}.bar small,.hint{color:var(--dim);font-size:13px}.tabs{display:flex;gap:4px;flex-wrap:wrap}.tabs button{background:#f3f6f6;border:1px solid transparent;padding:5px 10px;font-size:13px;border-radius:6px}.tabs button[aria-pressed=true]{background:#e1f0e9;color:#14584d;border-color:#b2cebf;font-weight:650}.diagram{overflow:auto;background-color:#fcfdfc;background-image:radial-gradient(#c5d4d2 .8px,transparent .8px);background-size:16px 16px}.map{width:100%;min-width:700px;height:auto;display:block}.map .node{cursor:pointer;outline:none}.node rect.base{stroke-width:1.2}.node:hover rect.base,.node:focus rect.base,.node.selected rect.base{stroke:#0d675b;stroke-width:2.8}.node text{pointer-events:none}.map .fade{opacity:.3}.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:12px;color:var(--dim);border-top:1px solid var(--line);padding:9px 17px}.legend i{display:inline-block;width:18px;border-top:2px solid #44816b;vertical-align:middle;margin-right:6px}.legend i.b{border-color:#547999}.legend i.o{border-color:#b17145;border-top-style:dashed}.detail{padding:17px 20px;margin:13px 0 21px;display:grid;grid-template-columns:minmax(145px,.8fr) 2fr auto;align-items:center;gap:14px}.detail p{font-size:14px;color:var(--dim)}.cta,button.action{border:1px solid #b8d0c5;background:#eff7f1;color:#185d4f;padding:7px 12px;font-size:14px;border-radius:7px;display:inline-flex;align-items:center;gap:6px;text-align:left}.cta:hover,.card:hover,button.action:hover{background:#e4f2e9}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:10px}.card{display:block;color:var(--ink);padding:15px}.card .ico{color:var(--teal);margin-bottom:6px}.card p,.subtitle{font-size:14px;color:var(--dim);margin-top:4px}.foot{margin-top:24px;border-top:1px solid var(--line);padding-top:11px;display:flex;flex-wrap:wrap;gap:16px;font-size:13px}.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:15px;padding:18px}.step{position:relative;border:1px solid #cbdcda;background:white;border-radius:9px;padding:13px 11px;text-align:left;min-height:104px}.step:not(:last-child):after{content:'›';position:absolute;right:-12px;top:36%;color:#677f82;font-size:20px}.step[aria-pressed=true]{border:2px solid #187664;background:#ecf6ef;padding:12px 10px}.step small{display:block;color:var(--teal);font:12px/1.5 ui-monospace,monospace;margin-bottom:5px}.step b{display:block;font-size:16px}.flowinfo,.pad{padding:18px}.flowinfo{background:#f4f8f6;border-top:1px solid var(--line)}.spec{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:10px}.spec div{border-left:2px solid #c3d9cf;padding-left:10px;font-size:14px}.spec b{display:block;color:var(--teal);margin-bottom:3px}.panelhead{margin:21px 0 8px}.tablewrap{overflow:auto}table{border-collapse:collapse;width:100%;min-width:540px;text-align:left}td,th{border-bottom:1px solid var(--line);padding:10px 14px;font-size:14px;vertical-align:top}th{font-size:13px;color:var(--dim);background:#f4f7f7}tr:last-child td{border-bottom:0}.pill{display:inline-block;background:#e1f0e7;color:#235e4d;border-radius:5px;padding:2px 7px;font-size:12px;white-space:nowrap}.sim{margin-top:14px;padding:17px}.sim form,.control{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin-top:13px}.control{margin-top:0}label{display:grid;gap:4px;font-size:13px;color:var(--dim)}select,input{background:white;border:1px solid #c3d3d0;border-radius:6px;padding:7px 9px}button.primary{background:#155c51;color:white;border:0;padding:9px 14px;border-radius:7px}.out{margin-top:12px;background:#f1f6f4;border-radius:7px;padding:11px 13px;font-size:14px;min-height:40px}.wrap{display:flex;gap:8px;flex-wrap:wrap}.mini{font:12px ui-monospace,monospace;color:var(--teal)}.compact{max-width:880px}a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #009f83;outline-offset:2px}.menu{display:none}.note{font-size:13px;color:var(--dim);margin-top:9px}@media(max-width:930px){.layout{grid-template-columns:172px minmax(0,1fr)}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.detail{grid-template-columns:1fr 2fr}.detail .cta{justify-self:start;grid-column:2}}@media(max-width:700px){.layout{display:block}aside{position:static;height:auto;padding:10px 14px}.brand{padding:0;border:0}.brandmark{width:31px;height:31px}.brand small{display:none}.menu{display:block;margin-left:auto;color:white;background:transparent;border:1px solid #6a9293;padding:4px 10px;border-radius:5px}nav{display:none}aside.open nav{display:block}header{height:40px}.hero p{font-size:14px}.cards,.spec,.detail{grid-template-columns:1fr}.detail .cta{grid-column:auto}.flow{grid-template-columns:1fr 1fr;padding:12px}.step:not(:last-child):after{display:none}.stamp{font-size:11px}.bar{align-items:flex-start}.cards{gap:8px}.spec{gap:8px}.map{min-width:670px}#page{padding-top:20px}}@media print{aside,header,.tabs,.foot,.menu{display:none}.layout{display:block}.box,.detail,.card{box-shadow:none}.map{min-width:0}#page{padding:0}}
+</style></head>
+<body><a class="skip" href="#main" id="skip">跳到正文</a><div class="layout"><aside id="side"><div class="brand"><span class="brandmark" id="mark"></span><div><b>设备管理平台</b><small>DESIGN ATLAS</small></div><button class="menu" id="menu" aria-controls="nav" aria-expanded="false">目录</button></div><nav id="nav" aria-label="设计图目录"></nav></aside><main id="main" tabindex="-1"><header><span>系统设计　/　<b id="crumb"></b></span><span class="stamp">2026.11.30</span></header><div id="page"></div></main></div>
+<script>
+'use strict';
+const $=s=>document.getElementById(s);
+const icons={map:'M3 4h7v6H3z M14 14h7v6h-7z M6 10v7h8 M10 7h8v7',admin:'M3 4h18v16H3z M3 9h18 M8 9v11',staff:'M7 3h10v18H7z M11 18h2',roles:'M12 2l8 4v6c0 5-4 8-8 10-4-2-8-5-8-10V6z M8 12l3 3 5-6',enroll:'M4 4h16v12H4z M2 20h20 M9 16l-1 4 M15 16l1 4',apps:'M3 3h7v7H3z M14 3h7v7h-7z M3 14h7v7H3z M14 14h7v7h-7z',batch:'M5 5h15 M5 12h15 M5 19h15 M2 5h.2 M2 12h.2 M2 19h.2',browser:'M2 4h20v16H2z M2 9h20 M5 6.5h1 M8 6.5h1',data:'M4 6c0-5 16-5 16 0s-16 5-16 0 M4 6v12c0 5 16 5 16 0V6 M4 12c0 5 16 5 16 0',sync:'M3 10a9 9 0 0116-5l2 2 M21 2v5h-5 M21 14a9 9 0 01-16 5l-2-2 M3 22v-5h5'};
+const ico=k=>'<svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="'+icons[k]+'"></path></svg>';
+const pages={
+map:['平台架构','系统总览','ARCHITECTURE','一个企业、一个 Apple Business 组织，服务上千台设备与上千名用户。'],
+admin:['操作界面','管理员控制台','ADMIN CONSOLE','总部和区域管理员共用完整控制台，查询范围和操作权限由服务端决定。'],
+staff:['','员工工作台','EMPLOYEE DESK','面向门店的一次设备操作：选择自己的设备，执行已授权的任务，查看回执。'],
+roles:['业务流程','身份与授权','ACCESS CONTROL','平台身份、业务授权与苹果执行身份分别记录。'],
+enroll:['','设备注册与领用','DEVICE ENROLLMENT','跟踪设备从采购入库到首次注册，再到交付使用的全过程。'],
+apps:['','受管 App 分发','MANAGED APPS','按设备、用户或用户组分发；用预设集变更驱动内置 MDM 执行。'],
+batch:['','批量发布与任务','BATCH OPERATIONS','以向 1,200 台门店 iPad 发布应用为例，查看目标快照、试点和逐设备回执。'],
+browser:['','网页专属操作','BROWSER OPERATIONS','以受监管 iPad 报失为例，展示人工办理方案。云端临时会话需在目标组织验证可用性。'],
+data:['部署与数据','云端部署与数据','CLOUD & DATA','Linux 上的部署边界、数据归属、同步策略与恢复机制。']};
+const go=(id,txt)=>'<a class="cta" href="#'+id+'">'+(txt||pages[id][1])+'</a>';
+const tabs=(items,active,attr)=>'<div class="tabs">'+items.map(([v,t])=>'<button '+attr+'="'+v+'" aria-pressed="'+(v===active)+'">'+t+'</button>').join('')+'</div>';
+const table=(heads,rows)=>'<div class="tablewrap"><table><thead><tr>'+heads.map(t=>'<th>'+t+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+const cards=ids=>'<div class="cards">'+ids.map(id=>'<a class="card" href="#'+id+'">'+ico(id)+'<h3>'+pages[id][1]+'</h3><p>'+pages[id][3]+'</p></a>').join('')+'</div>';
+const scope='单组织 · Mac / iPad';
+let current='map',path='all',node='api',phase=0,scenario='normal',role='region',adminTab='设备',ticket=null,batchN=0;
+const nav=Object.entries(pages).map(([id,[g,t]])=>(g?'<div class="nav-group">'+g+'</div>':'')+'<a href="#'+id+'" data-nav="'+id+'">'+ico(id)+'<span>'+t+'</span></a>').join('');
+$('nav').innerHTML=nav;$('mark').innerHTML=ico('map');
+$('menu').onclick=()=>{const open=$('side').classList.toggle('open');$('menu').setAttribute('aria-expanded',open)};
+$('skip').onclick=e=>{e.preventDefault();$('main').focus()};
+function render(){
+ const p=pages[current];$('crumb').textContent=p[1];document.title=p[1]+' · 苹果设备管理平台';
+ document.querySelectorAll('[data-nav]').forEach(a=>{if(a.dataset.nav===current)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+ const content=current==='map'?overview():current==='admin'?admin():current==='staff'?staff():current==='roles'?roles():current==='data'?infra():flowPage();
+ $('page').innerHTML='<div class="hero"><div><div class="label">'+p[2]+'</div><h1>'+p[1]+'</h1><p>'+p[3]+'</p>'+(['admin','staff'].includes(current)?'<a class="cta" style="margin-top:10px" href="设备管理平台 · 操作工作台.html#'+current+'/devices">进入'+(current==='admin'?'管理员':'员工')+'操作工作台 →</a>':'')+'</div></div>'+content+'<footer class="foot">'+go('map','架构总览')+'<span class="hint">交互设计稿 · 示例数据 · 离线可用</span></footer>';
+}
+function route(){const key=location.hash.slice(1);current=Object.hasOwn(pages,key)?key:'map';phase=0;scenario='normal';$('side').classList.remove('open');$('menu').setAttribute('aria-expanded',false);render();window.scrollTo(0,0)}
+window.addEventListener('hashchange',route);
+const nodes={
+ admin:[25,77,'管理员控制台','组织、设备与策略','admin','总部与区域管理员按授权范围管理库存、预设集和批量任务。','admin'],
+ staff:[25,211,'员工工作台','设备与可办任务','staff','一线员工用企业身份选择设备与 App。岗位权限与界面模式可以分别配置。','staff'],
+ api:[231,145,'业务 API','鉴权 · 业务校验','roles','Fastify 校验角色、门店、动作和 App 范围，同一事务写入操作单并入队。','roles'],
+ db:[436,145,'PostgreSQL','库存 · 授权 · 任务','data','库存供前台分页查询。任务保存目标快照、操作者、逐设备步骤及上次取得的苹果回执。','data'],
+ worker:[641,145,'任务执行器','pg-boss · Worker','batch','执行前再次鉴权；按设备处理冲突，保存异步任务 ID，按动作登记的路径办理。','batch'],
+ public:[847,77,'公开 API','同步与分配','apps','公开接口完成读取或分配。对受管 App，成功回执代表分配关系已变更。','apps'],
+ web:[847,211,'临时浏览器','官方网页办理','browser','在隔离的 Linux 浏览器中办理网页专属步骤；需要验证时交给有相应权限的人，结束后销毁会话。','browser'],
+ apple:[1053,145,'Apple Business','内置设备管理','enroll','苹果处理注册、管理设置和设备下发。设备联网后的实际回报与平台任务进度分别保存。','enroll']};
+const paths={all:['全部连接',Object.keys(nodes)],api:['API 执行',['admin','staff','api','db','worker','public','apple']],web:['网页办理',['admin','staff','api','db','worker','web','apple']]};
+function overview(){
+ const w=161,h=69;const focus=paths[path][1];
+ const gx=[['平台入口',25],['业务服务',231],['数据与队列',436],['执行调度',641],['执行方式',847],['苹果服务',1053]];
+ const edges=[['admin','api','M186 111 H206 V166 H229','g'],['staff','api','M186 246 H206 V192 H229','g'],['api','db','M392 180 H433','g'],['db','worker','M597 180 H638','g'],['worker','public','M802 169 H822 V111 H844','b'],['worker','web','M802 191 H822 V246 H844','o'],['public','apple','M1008 111 H1026 V166 H1050','b'],['web','apple','M1008 246 H1026 V193 H1050','o']];
+ const colors={g:'#44816b',b:'#547999',o:'#b17145'};
+ const marker=Object.entries(colors).map(([k,c])=>'<marker id="m'+k+'" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 1 L7 4 L0 7" fill="none" stroke="'+c+'" stroke-width="1.5"/></marker>').join('');
+ const lines=edges.map(([a,b,d,k])=>'<path class="'+(focus.includes(a)&&focus.includes(b)?'':'fade')+'" d="'+d+'" stroke="'+colors[k]+'" stroke-width="2" '+(k==='o'?'stroke-dasharray="5 4"':'')+' fill="none" marker-end="url(#m'+k+')"/>').join('');
+ const rects=Object.entries(nodes).map(([id,[x,y,t,s,ic]])=>{const bg=id==='web'?'#fff4e9':id==='public'||id==='apple'?'#eaf1fa':'#edf6ef';return '<g data-node="'+id+'" role="button" aria-label="'+t+'，查看组件说明" aria-pressed="'+(id===node)+'" tabindex="0" class="node '+(id===node?'selected ':'')+(focus.includes(id)?'':'fade')+'" transform="translate('+x+' '+y+')"><rect class="base" width="'+w+'" height="'+h+'" rx="11" fill="'+bg+'" stroke="#b3c7c4"/><g transform="translate(12 13)" stroke="#325e59" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="'+icons[ic]+'"/></g><text x="43" y="29" font-size="15" font-weight="650" fill="#203d43">'+t+'</text><text x="13" y="53" font-size="12.5" fill="#536b70">'+s+'</text></g>'}).join('');
+ const n=nodes[node];
+ return '<section class="box"><div class="bar"><div><h2>系统连接图</h2><small>选择组件查看职责，切换路径查看调用关系</small></div>'+tabs(Object.entries(paths).map(([k,v])=>[k,v[0]]),path,'data-path')+'</div><div class="diagram"><svg class="map" viewBox="0 0 1240 321" aria-label="从平台入口到苹果服务的六层连接图"><defs>'+marker+'</defs>'+gx.map(([t,x])=>'<text x="'+x+'" y="41" font-size="15" fill="#536b73">'+t+'</text>').join('')+lines+rects+'</svg></div><div class="legend"><span><i></i>平台内部</span><span><i class="b"></i>苹果公开接口</span><span><i class="o"></i>授权网页会话</span></div></section><section class="detail" aria-live="polite"><div><div class="mini">当前组件</div><h2>'+n[2]+'</h2></div><p>'+n[5]+'</p>'+go(n[6],'查看详细设计')+'</section><h2>业务流程</h2>'+cards(['enroll','apps','batch']);
+}
+const rolesData={
+ hq:['总部设备管理员','全组织设备与岗位目录','策略发布、批量任务、异常处理','苹果端按实际凭据和角色执行。'],
+ region:['区域设备管理员','授权区域内的门店及公用设备','设备调拨、授权应用分发、区域发布','不能向其他区域添加目标设备。'],
+ shop:['一线员工','本人或门店授权设备','运行获准业务流程、查看本人任务','安装和移除可单独授权；不能更改共享预设集。'],
+ audit:['审计人员','授权组织内的操作记录','按人员、设备或任务检索与导出','只读；不能提交设备变更。'],
+ owner:['平台管理员','平台组织、账号、角色和集成','身份接入、授予角色、配置苹果连接','设备写权限单独授予；权限变更计入审计。']};
+function roles(){const r=rolesData[role];return '<section class="box"><div class="bar"><h2>角色与资源范围</h2></div><div class="pad">'+tabs(Object.entries(rolesData).map(([k,v])=>[k,v[0]]),role,'data-role')+'<div class="spec"><div><b>可见范围</b>'+r[1]+'</div><div><b>可办业务</b>'+r[2]+'</div><div><b>执行边界</b>'+r[3]+'</div></div></div></section><h2 class="panelhead">一次请求怎样获准执行</h2><div class="box">'+table(['检查点','输入','通过后'],[['企业登录','OIDC 身份或本地账户','映射到稳定的平台用户 ID，载入组织关系'],['提交时鉴权','角色 × 动作 × 设备范围 × App 范围','存入目标快照和授权依据'],['执行前复核','最新的账号状态、范围和策略','仍然有权时执行；中途撤权则停止后续步骤'],['审计归属','平台发起人、人工办理人、苹果侧执行身份','关联同一操作单，保留分步回执']])+'</div>'+cards(['admin','staff','browser'])}
+const assets=[['SH-PD-021','前台收银 iPad','浦东一店','已注册','门店设备'],['SH-PD-022','移动收银 iPad','浦东一店','待注册','门店设备'],['SH-JA-108','设计师 MacBook Pro','静安办公室','已注册','员工设备'],['SH-JA-115','新入库 Mac mini','静安办公室','待分配','公用设备']];
+function admin(){
+ const items=['设备','人员','应用','任务'];
+ const data={
+ '设备':[['资产编号','设备','归属','注册状态','使用方式'],assets],
+ '人员':[['用户','部门 / 门店','角色','资源范围'],[['林佳','浦东一店','一线员工','门店授权设备'],['周宁','华东区','区域设备管理员','华东所属门店'],['陈旻','总部 IT','总部设备管理员','组织设备']]],
+ '应用':[['App','分发对象','策略','运维入口'],[['收银 App','设备','必装 · 自动安装',go('apps','查看分发')],['Pages','设备或用户','自动安装 · 岗位授权',go('staff','员工视角')],['企业通讯 App','用户组','办公基础配置',go('apps','查看分发')]]],
+ '任务':[['任务','对象','记录粒度','查看'],[['门店收银 App 发布','1,200 台 iPad','批次 / 单台设备',go('batch','发布流程')],['前台 iPad 报失','单台设备','任务 / 步骤 / 回执',go('browser','办理流程')]]]};
+ const [heads,rows]=data[adminTab];return '<section class="box"><div class="bar"><div><h2>总部设备管理员</h2><small>示例工作区 · 全组织</small></div>'+tabs(items.map(x=>[x,x]),adminTab,'data-admin')+'</div>'+(adminTab==='设备'?'<div class="pad control"><label>搜索台账<input type="search" id="inventory" placeholder="资产编号、门店或设备名"></label>'+go('enroll','注册与领用')+'</div>':'')+'<div id="adminTable">'+table(heads,rows)+'</div></section><h2 class="panelhead">管理入口</h2>'+cards(['roles','apps','batch','enroll','browser','data']);
+}
+function staff(){return '<section class="sim compact"><div class="line"><div><h2>林佳的设备工作台</h2>'+ '<p class="subtitle">浦东一店 · 已授权 Pages 的安装和移除</p></div><span class="pill">交互演示</span></div><form id="staffDemo"><label>设备<select id="staffDevice"><option>前台收银 iPad</option><option>移动收银 iPad</option></select></label><label>受管 App<select><option>Pages</option></select></label><label>操作<select id="staffAction"><option>安装</option><option>移除</option></select></label><button type="submit" class="primary">模拟提交</button></form><div class="out" role="status" id="demoResult">'+(ticket||'选择操作后，查看平台会向员工显示哪一种回执。')+'</div><div class="wrap" style="margin-top:12px">'+go('apps','查看后台分发过程')+go('roles','查看权限校验')+'</div></section><h2 class="panelhead">员工还可以办理</h2>'+cards(['browser','enroll']);}
+const flows={
+ enroll:{links:['admin','apps'],steps:[
+ ['入库核对','资产管理员','采购清单、序列号和门店','匹配 Apple Business 组织中的设备记录，建立平台资产编号。','已入库，记录苹果设备 ID。','未匹配的设备进入待核对清单，由资产管理员检查组织与采购记录。'],
+ ['分配管理服务','任务执行器','组织设备 ID 和指定的管理服务','将符合条件的设备分配给 Apple Business 内置设备管理，保存分配结果。','已分配，等待设备注册。','设备已由另一服务管理时暂停，由管理员选择并评估迁移方式。'],
+ ['首次注册','设备与苹果服务','完成服务分配的 Mac 或 iPad','在适用的自动设备注册流程中，设备联网并按设置助理提示完成注册。','平台同步苹果端注册记录，更新最后核对时间。','设备尚未联网或未完成设置时保持待注册，保留原资产与目标配置。'],
+ ['领用交付','门店负责人','已注册的设备、领用人或门店','绑定平台内的使用关系，分配适用的 App，按岗位开放操作。','设备进入门店台账和员工授权清单。','调店时重新计算范围，历史操作保留原发起人和当时的门店。']
+ ]},
+ apps:{links:['staff','roles','batch'],steps:[
+ ['选择设备和 App','一线员工','本人或门店获授权的设备、受管 App 目录','选择安装或移除。示例中，Pages 有一个独立的设备 Blueprint（预设集）。','生成包含设备、App、动作的请求。','设备尚未注册时，返回注册进度并保留目标选择。'],
+ ['检查分配条件','平台业务 API','角色权限、App 许可、有效分配来源','安装前核对许可证与安装策略。移除前检查设备、用户及用户组关联的全部预设集。','返回可执行的分配变更和影响范围。','若其他预设集仍要求此 App，显示来源并交管理员处理，避免连带影响其他用户。'],
+ ['变更设备分配','任务执行器','目标设备 ID 和单 App 预设集 ID','通过 Apple Business API 把设备加入或移出预设集；保持预设集内容完整。','保存分配回执，员工看到“已更新分配”。','若请求超时，先读取当前成员关系；只对尚未完成的变更重试。'],
+ ['核对设备结果','苹果内置 MDM 与平台','安装策略、设备联网状态、可获取的结果','自动安装策略由苹果下发；手动安装策略显示为可供下载。解除全部相关分配后，苹果执行移除。','仅在取得可靠设备状态后显示已安装或已移除，否则保留待确认。','离线设备继续等待。iPad 移除受管 App 可能同时删除其中的数据，提交前提示操作者。']
+ ]},
+ batch:{links:['apps','admin','data'],steps:[
+ ['冻结目标','总部管理员','门店筛选条件、App 和发布策略','保存本次发布的 1,200 台 iPad 快照及其授权依据，后续分批使用同一清单。','生成发布单和目标总数。','将未注册、无权限或缺少许可的目标列为例外，显示准确数量。'],
+ ['试点验证','试点门店','从快照中选定的 50 台设备','先发布试点，结合苹果分配回执与门店实机反馈决定是否扩大范围。','批准继续或暂停后续发布。','试点异常时暂停后续批次，保留已完成设备和已有分配。'],
+ ['分批提交','任务执行器','剩余 1,150 个目标','限制并发并分批执行。给每台设备的每个操作步骤生成去重标识。','逐台记录已受理、已拒绝或结果未知。','遇到限流按服务端提示退避；结果未知时先查现有分配。'],
+ ['复核与收尾','发布负责人','逐设备回执和待核对清单','核对不确定的分配，单独跟进拒绝原因，将分配进度与实机安装进度分别展示。','生成发布摘要，支持按门店或失败原因查看。','已接受的分配不重复提交；异常设备单独修正后可创建后续任务。']
+ ]},
+ browser:{links:['roles','admin','data'],steps:[
+ ['提交报失','一线员工','本门店的设备、报失说明与联系信息','员工在平台提交工单。平台核对目标是否为组织持有、受监管且已注册的 iPad。','工单进入授权办理队列。','设备条件不符时说明原因，保留报失记录。'],
+ ['分派办理人','平台业务 API','动作能力清单、设备范围、可办理人员','当所在组织缺少已验证的公开执行接口时，分派给拥有相应苹果权限的人。','记录发起人、办理人、目标与工单 ID。','无人具有对应权限时标记待指派，避免启动无权完成的会话。'],
+ ['在官方页面确认','授权办理人','专属临时会话及本人苹果身份','办理人在苹果官方页面完成登录、二次验证和操作确认。平台只记录工单进度。','办理人回填提交结果，关闭并销毁临时会话。','验证中断或会话过期时返回待办理。平台不收集密码、验证码或会话令牌。'],
+ ['核对报失状态','平台与办理人','工单和苹果侧可读取的状态','查询可用设备状态或由办理人复核官方结果，记录时间及依据。','区分已提交、等待设备联网与已进入丢失模式。','提交结果不明时先核对；事实未明时保留待确认，避免重复操作。']
+ ]}};
+const references={
+ apps:[['Apple · 配置 App 安装','https://support.apple.com/en-gb/guide/business/axmf6ab5d3eb/web'],['Apple · 将设备加入预设集','https://developer.apple.com/documentation/applebusinessapi/add-org-devices-to-a-blueprint'],['Apple · 将设备移出预设集','https://developer.apple.com/documentation/applebusinessapi/remove-org-devices-from-a-blueprint']],
+ enroll:[['Apple · 内置设备管理服务','https://support.apple.com/en-sa/guide/business/axmc7864dd73/web']],
+ browser:[['Apple · 设备丢失模式与锁定','https://support.apple.com/en-au/guide/business/axmc3c3e0b1e/1/web/1'],['Apple · 公开接口目录','https://developer.apple.com/documentation/applebusinessapi']]};
+const batchStates=[
+ ['待试点',0,1200,0,0,'开始试点'],
+ ['试点完成，示例门店已确认',50,1150,0,0,'发布剩余目标'],
+ ['分批提交完成',1170,0,20,10,'核对 20 台设备的分配'],
+ ['已核对，10 台需处理拒绝原因',1190,0,0,10,'重置演示']
+];
+function batchDemo(){
+ const [status,...values]=batchStates[batchN];
+ return '<section class="sim"><div class="line"><h2>模拟发布 1,200 台 iPad</h2><span class="pill">'+status+'</span></div>'+table(['分配已接受','等待提交','结果待核对','分配被拒绝'],[values.slice(0,4)])+'<div class="pad"><button class="primary" data-batch>'+values[4]+'</button></div></section>';
+}
+function flowPage(){
+ const f=flows[current],s=f.steps[phase];
+ const fields=scenario==='normal'?[['输入',s[2]],['处理',s[3]],['回执',s[4]]]:[['遇到异常时',s[5]]];
+ const refs=references[current]||[];
+ return '<section class="box"><div class="bar"><div><h2>办理流程</h2><small>选择步骤查看负责人、输入和回执</small></div>'+tabs([['normal','正常流程'],['exception','异常处理']],scenario,'data-scenario')+'</div><div class="flow">'+f.steps.map(([name,owner],i)=>'<button class="step" data-phase="'+i+'" aria-pressed="'+(phase===i)+'"><small>0'+(i+1)+'</small><b>'+name+'</b>'+owner+'</button>').join('')+'</div><div class="flowinfo"><div class="mini">步骤 '+(phase+1)+' / '+f.steps.length+'</div><h2>'+s[0]+'</h2><div class="spec">'+fields.map(([title,body])=>'<div><b>'+title+'</b>'+body+'</div>').join('')+'</div></div></section>'+(current==='batch'?batchDemo()+'<section class="box" style="margin-top:16px"><div class="bar"><h2>组合任务示例 · 门店 iPad 交付</h2></div>'+table(['顺序','执行条件','失败时'],[['确认注册','设备已注册到指定管理服务。','停在待注册，允许恢复。'],['分配岗位 App','逐个应用收银、排班两个设备预设集。','记录已成功的 App，仅核对或重试未完成步骤。'],['更新领用台账','必要 App 的结果达到交付要求。','设备离线则保留待核对，门店可查看进度。']])+'</section>':'')+'<h2 class="panelhead">关联页面</h2>'+cards(f.links)+(refs.length?'<div class="note">官方资料　'+refs.map(([title,url])=>'<a target="_blank" rel="noopener" href="'+url+'">'+title+' ↗</a>').join('　')+'</div>':'');
+}
+let infraTab='部署组件';
+const infrastructure={
+ '部署组件':[['组件','云端 Linux 部署','职责'],[
+ ['Web 与业务 API','React / TypeScript 前端、HTTPS 网关、Fastify 服务','企业登录、资源鉴权、查询台账和提交操作。可水平扩容。'],
+ ['事务数据库与任务','PostgreSQL、pg-boss','操作单、目标快照与队列保持事务一致；按设备和步骤去重。'],
+ ['后台执行器','独立 Worker 进程','批量分配、限流、轮询和定时核对；与交互查询独立扩容。'],
+ ['网页登录环境','按工单启动、限并发、独立会话','仅限授权人工办理；苹果身份验证在官方页面内完成，结束销毁会话。'],
+ ['身份与密钥','企业 IdP（OIDC）、云密钥服务','平台使用稳定的用户标识，苹果 API 密钥按集成授权与轮换。']]],
+ '数据归属':[['记录','权威来源','平台保存'],[
+ ['人员和岗位','企业身份源 / 平台授权','用户 ID、部门、角色、设备和 App 授权范围。'],
+ ['Apple 设备与注册','Apple Business','苹果设备 ID、注册状态、管理服务、同步时间。门店与领用关系由平台维护。'],
+ ['受管 App 和预设集','Apple Business','预设集 ID、安装策略、分配关系及最后一次核对结果。'],
+ ['操作和审计','平台任务库','发起人、办理人、目标、步骤、回执与异常原因。']]],
+ '同步与恢复':[['场景','处理','核对方式'],[
+ ['常规查询','前台分页读取台账，显示最后同步时间。','后台增量拉取；受支持的事件经校验和去重后触发同步，周期性全量核对。'],
+ ['外部请求超时','保持结果未知，按目标查当前状态。','满足目标则补记回执，否则在授权有效时重试。'],
+ ['服务重启','恢复持久化队列中的未完成步骤。','按操作 ID 与步骤去重，核对已提交的远端变更。'],
+ ['容量与可用性','按队列等待时间、限流率和数据库延迟扩容。','用试点与批量负载测试验证吞吐，定期演练备份恢复。']]]};
+function infra(){
+ const [heads,rows]=infrastructure[infraTab];
+ return '<section class="box"><div class="bar"><h2>生产部署设计</h2>'+tabs(Object.keys(infrastructure).map(x=>[x,x]),infraTab,'data-infra')+'</div>'+table(heads,rows)+'</section><h2 class="panelhead">查看组件如何协作</h2>'+cards(['map','batch','browser']);
+}
+const controls=['node','path','phase','scenario','role','admin','infra','batch'];
+document.addEventListener('click',event=>{
+ const el=event.target.closest(controls.map(k=>'[data-'+k+']').join(','));
+ if(!el)return;
+ const key=controls.find(k=>el.hasAttribute('data-'+k)),value=el.dataset[key];
+ switch(key){
+ case 'node':node=value;break;
+ case 'path':path=value;if(!paths[path][1].includes(node))node=path==='api'?'public':'web';break;
+ case 'phase':phase=Number(value);break;
+ case 'scenario':scenario=value;break;
+ case 'role':role=value;break;
+ case 'admin':adminTab=value;break;
+ case 'infra':infraTab=value;break;
+ case 'batch':batchN=(batchN+1)%batchStates.length;break;
+ }
+ render();
+ document.querySelector('[data-'+key+'="'+value+'"]')?.focus({preventScroll:true});
+});
+document.addEventListener('keydown',event=>{
+ if((event.key==='Enter'||event.key===' ')&&event.target.hasAttribute('data-node')){
+ event.preventDefault();event.target.dispatchEvent(new MouseEvent('click',{bubbles:true}));
+ }
+});
+document.addEventListener('input',event=>{
+ if(event.target.id!=='inventory')return;
+ const q=event.target.value.trim().toLowerCase();
+ const rows=assets.filter(row=>row.some(value=>value.toLowerCase().includes(q)));
+ $('adminTable').innerHTML=rows.length?table(['资产编号','设备','归属','注册状态','使用方式'],rows):'<div class="pad" role="status">没有匹配的设备，请更换关键字。</div>';
+});
+document.addEventListener('submit',event=>{
+ if(event.target.id!=='staffDemo')return;
+ event.preventDefault();
+ const device=$('staffDevice').value,action=$('staffAction').value;
+ ticket=device==='移动收银 iPad'?'设备仍待注册。请先完成注册，再提交 Pages 的'+action+'请求。':'演示操作单 · '+device+' · '+action+' Pages。平台已受理，等待执行器核对分配。';
+ $('demoResult').textContent=ticket;
+});
+route();
+</script></body></html>

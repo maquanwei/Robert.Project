@@ -1,0 +1,718 @@
+[
+  {
+    "group": "Devices",
+    "title": "Get Organization Devices",
+    "method": "GET",
+    "path": "/v1/orgDevices",
+    "query": [
+      "fields[orgDevices]",
+      "limit",
+      "cursor",
+      "filter[serialNumber]",
+      "filter[productFamily]",
+      "filter[purchaseSourceType]",
+      "filter[orderNumber]",
+      "filter[status]",
+      "filter[addedToOrgDateTime]",
+      "filter[addedToOrgDateTime][GT]",
+      "filter[addedToOrgDateTime][GTE]",
+      "filter[addedToOrgDateTime][LT]",
+      "filter[addedToOrgDateTime][LTE]",
+      "filter[orderDateTime]",
+      "filter[orderDateTime][GT]",
+      "filter[orderDateTime][GTE]",
+      "filter[orderDateTime][LT]",
+      "filter[orderDateTime][LTE]"
+    ],
+    "body": false,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/get-org-devices"
+  },
+  {
+    "group": "Devices",
+    "title": "Get Device Information",
+    "method": "GET",
+    "path": "/v1/orgDevices/{id}",
+    "query": [
+      "fields[orgDevices]"
+    ],
+    "body": false,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/get-orgdevice-information"
+  },
+  {
+    "group": "Devices",
+    "title": "Get AppleCare coverage Information for a Device",
+    "method": "GET",
+    "path": "/v1/orgDevices/{id}/appleCareCoverage",
+    "query": [
+      "fields[appleCareCoverage]",
+      "limit"
+    ],
+    "body": false,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/get-all-applecare-coverage-for-an-orgdevice"
+  },
+  {
+    "group": "Devices",
+    "title": "Get Devices Enrolled in Apple Device Management Service",
+    "method": "GET",
+    "path": "/v1/mdmDevices",
+    "query": [
+      "fields[mdmDevices]",
+      "limit"
+    ],
+    "body": false,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/get-apple-mdm-enrolled-devices"
+  },
+  {
+    "group": "Devices",
+    "title": "Get Details for a Device Enrolled in Apple Device Management Service",
+    "method": "GET",
+    "path": "/v1/mdmDevices/{id}/details",
+    "query": [
+      "fields[mdmDeviceDetails]"
+    ],
+    "body": false,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/get-the-details-for-apple-mdm-enrolled-device"
+  },
+  {
+    "group": "Device Management Services",
+    "title": "Get Device Management Services",
+    "method": "GET",
+    "path": "/v1/mdmServers",
+    "query": [
+      "fields[mdmServers]",
+      "limit"
+    ],
+    "body": false,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/get-mdm-servers"
+  },
+  {
+    "group": "Device Management Services",
+    "title": "Get Device Management Service Information",
+    "method": "GET",
+    "path": "/v1/mdmServers/{id}",
+    "query": [
+      "fields[mdmServers]"
+    ],
+    "body": false,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/get-mdmserver-information"
+  },
+  {
+    "group": "Device Management Services",
+    "title": "Create a Device Management Service",
+    "method": "POST",
+    "path": "/v1/mdmServers",
+    "query": [],
+    "body": true,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/create-an-mdmserver"
+  },
+  {
+    "group": "Device Management Services",
+    "title": "Update a Device Management Service",
+    "method": "PATCH",
+    "path": "/v1/mdmServers/{id}",
+    "query": [],
+    "body": true,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/update-an-mdmserver"
+  },
+  {
+    "group": "Device Management Services",
+    "title": "Delete a Device Management Service",
+    "method": "DELETE",
+    "path": "/v1/mdmServers/{id}",
+    "query": [],
+    "body": false,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/delete-an-mdmserver"
+  },
+  {
+    "group": "Device Management Services",
+    "title": "Get the Device Serial Numbers for a Device Management Service",
+    "method": "GET",
+    "path": "/v1/mdmServers/{id}/relationships/devices",
+    "query": [
+      "limit"
+    ],
+    "body": false,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/get-all-device-ids-for-an-mdmserver"
+  },
+  {
+    "group": "Device Management Services",
+    "title": "Get the Assigned Device Management Service ID for a Device",
+    "method": "GET",
+    "path": "/v1/orgDevices/{id}/relationships/assignedServer",
+    "query": [],
+    "body": false,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/get-the-assigned-server-id-for-an-orgdevice"
+  },
+  {
+    "group": "Device Management Services",
+    "title": "Get the Assigned Device Management Service Information for a Device",
+    "method": "GET",
+    "path": "/v1/orgDevices/{id}/assignedServer",
+    "query": [
+      "fields[mdmServers]"
+    ],
+    "body": false,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/get-the-assigned-server-information-for-an-orgdevice"
+  },
+  {
+    "group": "Device Management Services",
+    "title": "Assign or Unassign Devices to a Device Management Service or Release Devices",
+    "method": "POST",
+    "path": "/v1/orgDeviceActivities",
+    "query": [],
+    "body": true,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/create-an-orgdeviceactivity"
+  },
+  {
+    "group": "Device Management Services",
+    "title": "Get Organization Device Activity Information",
+    "method": "GET",
+    "path": "/v1/orgDeviceActivities/{id}",
+    "query": [
+      "fields[orgDeviceActivities]"
+    ],
+    "body": false,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/get-orgdeviceactivity-information"
+  },
+  {
+    "group": "Users",
+    "title": "Get Users",
+    "method": "GET",
+    "path": "/v1/users",
+    "query": [
+      "fields[users]",
+      "limit"
+    ],
+    "body": false,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/get-users"
+  },
+  {
+    "group": "Users",
+    "title": "Get User Information",
+    "method": "GET",
+    "path": "/v1/users/{id}",
+    "query": [
+      "fields[users]"
+    ],
+    "body": false,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/get-user-information"
+  },
+  {
+    "group": "UserGroups",
+    "title": "Get User Groups",
+    "method": "GET",
+    "path": "/v1/userGroups",
+    "query": [
+      "fields[userGroups]",
+      "limit"
+    ],
+    "body": false,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/get-user-groups"
+  },
+  {
+    "group": "UserGroups",
+    "title": "Get User Group Information",
+    "method": "GET",
+    "path": "/v1/userGroups/{id}",
+    "query": [
+      "fields[userGroups]"
+    ],
+    "body": false,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/get-usergroup-information"
+  },
+  {
+    "group": "UserGroups",
+    "title": "Get User IDs for a User Group",
+    "method": "GET",
+    "path": "/v1/userGroups/{id}/relationships/users",
+    "query": [
+      "limit"
+    ],
+    "body": false,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/get-all-user-ids-for-a-user-group"
+  },
+  {
+    "group": "Organizational Units",
+    "title": "Get Organizational Units",
+    "method": "GET",
+    "path": "/v1/organizationalUnits",
+    "query": [
+      "fields[organizationalUnits]",
+      "limit"
+    ],
+    "body": false,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/get-organizational-units"
+  },
+  {
+    "group": "Organizational Units",
+    "title": "Get Organizational Unit Information",
+    "method": "GET",
+    "path": "/v1/organizationalUnits/{id}",
+    "query": [
+      "fields[organizationalUnits]"
+    ],
+    "body": false,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/get-organizationalunit-information"
+  },
+  {
+    "group": "Apps and Packages",
+    "title": "Get Apps",
+    "method": "GET",
+    "path": "/v1/apps",
+    "query": [
+      "fields[apps]",
+      "limit"
+    ],
+    "body": false,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/get-apps"
+  },
+  {
+    "group": "Apps and Packages",
+    "title": "Get App Information",
+    "method": "GET",
+    "path": "/v1/apps/{id}",
+    "query": [
+      "fields[apps]"
+    ],
+    "body": false,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/get-app-information"
+  },
+  {
+    "group": "Apps and Packages",
+    "title": "Get Packages",
+    "method": "GET",
+    "path": "/v1/packages",
+    "query": [
+      "fields[packages]",
+      "limit"
+    ],
+    "body": false,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/get-packages"
+  },
+  {
+    "group": "Apps and Packages",
+    "title": "Get Package Information",
+    "method": "GET",
+    "path": "/v1/packages/{id}",
+    "query": [
+      "fields[packages]"
+    ],
+    "body": false,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/get-package-information"
+  },
+  {
+    "group": "Blueprints",
+    "title": "Get Blueprints",
+    "method": "GET",
+    "path": "/v1/blueprints",
+    "query": [
+      "fields[blueprints]",
+      "limit",
+      "include",
+      "limit[apps]",
+      "limit[configurations]",
+      "limit[packages]",
+      "limit[orgDevices]",
+      "limit[users]",
+      "limit[userGroups]"
+    ],
+    "body": false,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/get-blueprints"
+  },
+  {
+    "group": "Blueprints",
+    "title": "Create a Blueprint",
+    "method": "POST",
+    "path": "/v1/blueprints",
+    "query": [],
+    "body": true,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/create-a-blueprint"
+  },
+  {
+    "group": "Blueprints",
+    "title": "Get Blueprint Information",
+    "method": "GET",
+    "path": "/v1/blueprints/{id}",
+    "query": [
+      "fields[blueprints]",
+      "include",
+      "limit[apps]",
+      "limit[configurations]",
+      "limit[packages]",
+      "limit[orgDevices]",
+      "limit[users]",
+      "limit[userGroups]"
+    ],
+    "body": false,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/get-blueprint-information"
+  },
+  {
+    "group": "Blueprints",
+    "title": "Update a Blueprint",
+    "method": "PATCH",
+    "path": "/v1/blueprints/{id}",
+    "query": [],
+    "body": true,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/update-a-blueprint"
+  },
+  {
+    "group": "Blueprints",
+    "title": "Delete a Blueprint",
+    "method": "DELETE",
+    "path": "/v1/blueprints/{id}",
+    "query": [],
+    "body": false,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/delete-a-blueprint"
+  },
+  {
+    "group": "Blueprints",
+    "title": "Get App IDs for a Blueprint",
+    "method": "GET",
+    "path": "/v1/blueprints/{id}/relationships/apps",
+    "query": [
+      "limit"
+    ],
+    "body": false,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/get-all-app-ids-for-a-blueprint"
+  },
+  {
+    "group": "Blueprints",
+    "title": "Add Apps to a Blueprint",
+    "method": "POST",
+    "path": "/v1/blueprints/{id}/relationships/apps",
+    "query": [],
+    "body": true,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/add-apps-to-a-blueprint"
+  },
+  {
+    "group": "Blueprints",
+    "title": "Remove Apps from a Blueprint",
+    "method": "DELETE",
+    "path": "/v1/blueprints/{id}/relationships/apps",
+    "query": [],
+    "body": true,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/remove-apps-from-a-blueprint"
+  },
+  {
+    "group": "Blueprints",
+    "title": "Get Configuration IDs for a Blueprint",
+    "method": "GET",
+    "path": "/v1/blueprints/{id}/relationships/configurations",
+    "query": [
+      "limit"
+    ],
+    "body": false,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/get-all-configuration-ids-for-a-blueprint"
+  },
+  {
+    "group": "Blueprints",
+    "title": "Add Configurations to a Blueprint",
+    "method": "POST",
+    "path": "/v1/blueprints/{id}/relationships/configurations",
+    "query": [],
+    "body": true,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/add-configurations-to-a-blueprint"
+  },
+  {
+    "group": "Blueprints",
+    "title": "Remove Configurations from a Blueprint",
+    "method": "DELETE",
+    "path": "/v1/blueprints/{id}/relationships/configurations",
+    "query": [],
+    "body": true,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/remove-configurations-from-a-blueprint"
+  },
+  {
+    "group": "Blueprints",
+    "title": "Get Package IDs for a Blueprint",
+    "method": "GET",
+    "path": "/v1/blueprints/{id}/relationships/packages",
+    "query": [
+      "limit"
+    ],
+    "body": false,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/get-all-package-ids-for-a-blueprint"
+  },
+  {
+    "group": "Blueprints",
+    "title": "Add Packages to a Blueprint",
+    "method": "POST",
+    "path": "/v1/blueprints/{id}/relationships/packages",
+    "query": [],
+    "body": true,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/add-packages-to-a-blueprint"
+  },
+  {
+    "group": "Blueprints",
+    "title": "Remove Packages from a Blueprint",
+    "method": "DELETE",
+    "path": "/v1/blueprints/{id}/relationships/packages",
+    "query": [],
+    "body": true,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/remove-packages-from-a-blueprint"
+  },
+  {
+    "group": "Blueprints",
+    "title": "Get Device IDs for a Blueprint",
+    "method": "GET",
+    "path": "/v1/blueprints/{id}/relationships/orgDevices",
+    "query": [
+      "limit"
+    ],
+    "body": false,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/get-all-orgdevice-ids-for-a-blueprint"
+  },
+  {
+    "group": "Blueprints",
+    "title": "Add Devices to a Blueprint",
+    "method": "POST",
+    "path": "/v1/blueprints/{id}/relationships/orgDevices",
+    "query": [],
+    "body": true,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/add-org-devices-to-a-blueprint"
+  },
+  {
+    "group": "Blueprints",
+    "title": "Remove Devices from a Blueprint",
+    "method": "DELETE",
+    "path": "/v1/blueprints/{id}/relationships/orgDevices",
+    "query": [],
+    "body": true,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/remove-org-devices-from-a-blueprint"
+  },
+  {
+    "group": "Blueprints",
+    "title": "Get User IDs for a Blueprint",
+    "method": "GET",
+    "path": "/v1/blueprints/{id}/relationships/users",
+    "query": [
+      "limit"
+    ],
+    "body": false,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/get-all-user-ids-for-a-blueprint"
+  },
+  {
+    "group": "Blueprints",
+    "title": "Add Users to a Blueprint",
+    "method": "POST",
+    "path": "/v1/blueprints/{id}/relationships/users",
+    "query": [],
+    "body": true,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/add-users-to-a-blueprint"
+  },
+  {
+    "group": "Blueprints",
+    "title": "Remove Users from a Blueprint",
+    "method": "DELETE",
+    "path": "/v1/blueprints/{id}/relationships/users",
+    "query": [],
+    "body": true,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/remove-users-from-a-blueprint"
+  },
+  {
+    "group": "Blueprints",
+    "title": "Get User Group IDs for a Blueprint",
+    "method": "GET",
+    "path": "/v1/blueprints/{id}/relationships/userGroups",
+    "query": [
+      "limit"
+    ],
+    "body": false,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/get-all-user-group-ids-for-a-blueprint"
+  },
+  {
+    "group": "Blueprints",
+    "title": "Add User Groups to a Blueprint",
+    "method": "POST",
+    "path": "/v1/blueprints/{id}/relationships/userGroups",
+    "query": [],
+    "body": true,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/add-user-groups-to-a-blueprint"
+  },
+  {
+    "group": "Blueprints",
+    "title": "Remove User Groups from a Blueprint",
+    "method": "DELETE",
+    "path": "/v1/blueprints/{id}/relationships/userGroups",
+    "query": [],
+    "body": true,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/remove-user-groups-from-a-blueprint"
+  },
+  {
+    "group": "Configurations",
+    "title": "Get Configurations",
+    "method": "GET",
+    "path": "/v1/configurations",
+    "query": [
+      "fields[configurations]",
+      "limit"
+    ],
+    "body": false,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/get-configurations"
+  },
+  {
+    "group": "Configurations",
+    "title": "Create a Configuration",
+    "method": "POST",
+    "path": "/v1/configurations",
+    "query": [],
+    "body": true,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/create-a-configuration"
+  },
+  {
+    "group": "Configurations",
+    "title": "Get Configuration Information",
+    "method": "GET",
+    "path": "/v1/configurations/{id}",
+    "query": [
+      "fields[configurations]"
+    ],
+    "body": false,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/get-configuration-information"
+  },
+  {
+    "group": "Configurations",
+    "title": "Update a Configuration",
+    "method": "PATCH",
+    "path": "/v1/configurations/{id}",
+    "query": [],
+    "body": true,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/update-a-configuration"
+  },
+  {
+    "group": "Configurations",
+    "title": "Delete a Configuration",
+    "method": "DELETE",
+    "path": "/v1/configurations/{id}",
+    "query": [],
+    "body": false,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/delete-a-configuration"
+  },
+  {
+    "group": "Webhooks",
+    "title": "Get Webhooks",
+    "method": "GET",
+    "path": "/v1/webhooks",
+    "query": [
+      "fields[webhooks]",
+      "limit",
+      "cursor"
+    ],
+    "body": false,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/get-webhooks"
+  },
+  {
+    "group": "Webhooks",
+    "title": "Get Webhook Information",
+    "method": "GET",
+    "path": "/v1/webhooks/{id}",
+    "query": [
+      "fields[webhooks]"
+    ],
+    "body": false,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/get-webhook-information"
+  },
+  {
+    "group": "Webhooks",
+    "title": "Create a Webhook",
+    "method": "POST",
+    "path": "/v1/webhooks",
+    "query": [],
+    "body": true,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/create-a-webhook"
+  },
+  {
+    "group": "Webhooks",
+    "title": "Update a Webhook",
+    "method": "PATCH",
+    "path": "/v1/webhooks/{id}",
+    "query": [],
+    "body": true,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/update-a-webhook"
+  },
+  {
+    "group": "Webhooks",
+    "title": "Delete a Webhook",
+    "method": "DELETE",
+    "path": "/v1/webhooks/{id}",
+    "query": [],
+    "body": false,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/delete-a-webhook"
+  },
+  {
+    "group": "Webhooks",
+    "title": "Get All Deliveries for a Webhook",
+    "method": "GET",
+    "path": "/v1/webhooks/{id}/deliveries",
+    "query": [
+      "filter[deliveryState]",
+      "filter[createdDateTimeAtOrAfter]",
+      "filter[createdDateTimeAtBefore]",
+      "fields[webhookDeliveries]",
+      "fields[webhookEvents]",
+      "limit",
+      "cursor",
+      "include"
+    ],
+    "body": false,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/get-all-deliveries-for-a-webhook"
+  },
+  {
+    "group": "Webhooks",
+    "title": "Create a WebhookDelivery",
+    "method": "POST",
+    "path": "/v1/webhookDeliveries",
+    "query": [],
+    "body": true,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/create-a-webhookdelivery"
+  },
+  {
+    "group": "Webhooks",
+    "title": "Create a WebhookPing",
+    "method": "POST",
+    "path": "/v1/webhookPings",
+    "query": [],
+    "body": true,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/create-a-webhookping"
+  },
+  {
+    "group": "Audit Events",
+    "title": "Get Audit Events",
+    "method": "GET",
+    "path": "/v1/auditEvents",
+    "query": [
+      "filter[startTimestamp]",
+      "filter[endTimestamp]",
+      "filter[actorId]",
+      "filter[subjectId]",
+      "filter[type]",
+      "limit",
+      "fields[auditEvents]",
+      "cursor"
+    ],
+    "body": false,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/get-audit-events"
+  },
+  {
+    "group": "Endpoints",
+    "title": "Get All User IDs for an Organizational Unit",
+    "method": "GET",
+    "path": "/v1/organizationalUnits/{id}/relationships/users",
+    "query": [
+      "limit"
+    ],
+    "body": false,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/get-all-user-ids-for-an-organizational-unit"
+  },
+  {
+    "group": "Endpoints",
+    "title": "Get the Activation Lock Status for a Device",
+    "method": "GET",
+    "path": "/v1/orgDevices/{id}/activationLockStatus",
+    "query": [
+      "fields[activationLockStatus]"
+    ],
+    "body": false,
+    "doc": "https://developer.apple.com/documentation/applebusinessapi/get-the-activation-lock-status-information-for-an-orgdevice"
+  }
+]
