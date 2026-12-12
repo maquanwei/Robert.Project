@@ -34,7 +34,3 @@ Use `APP_URL` for a non-default smoke-test URL. Stopping the application preserv
 After PHP/CSS edits, run `docker compose up -d --build --wait`.
 
 This is a single shared development workspace, without user accounts. Keep it on a trusted local network or behind an authentication gateway; add authentication and HTTPS before exposing it publicly. Do not commit the generated `.env`.
-
-## Apple Business 设备管理平台
-
-[设备工作区与接入说明](device-console/README.md)包含管理员控制台、员工工作台和受管 App 分配流程。使用 Node.js 24，在 `device-console/` 下运行 `npm test` 验证，运行 `npm start` 启动本地演示。
